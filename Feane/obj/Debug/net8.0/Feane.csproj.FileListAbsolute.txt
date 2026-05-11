@@ -1,0 +1,66 @@
+C:\Users\Acer\Desktop\New folder (2)\Feane\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Acer\Desktop\New folder (2)\Feane\bin\Debug\net8.0\appsettings.json
+C:\Users\Acer\Desktop\New folder (2)\Feane\bin\Debug\net8.0\Feane.staticwebassets.runtime.json
+C:\Users\Acer\Desktop\New folder (2)\Feane\bin\Debug\net8.0\Feane.staticwebassets.endpoints.json
+C:\Users\Acer\Desktop\New folder (2)\Feane\bin\Debug\net8.0\Feane.exe
+C:\Users\Acer\Desktop\New folder (2)\Feane\bin\Debug\net8.0\Feane.deps.json
+C:\Users\Acer\Desktop\New folder (2)\Feane\bin\Debug\net8.0\Feane.runtimeconfig.json
+C:\Users\Acer\Desktop\New folder (2)\Feane\bin\Debug\net8.0\Feane.dll
+C:\Users\Acer\Desktop\New folder (2)\Feane\bin\Debug\net8.0\Feane.pdb
+C:\Users\Acer\Desktop\New folder (2)\Feane\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Acer\Desktop\New folder (2)\Feane\obj\Debug\net8.0\Feane.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Acer\Desktop\New folder (2)\Feane\obj\Debug\net8.0\Feane.AssemblyInfoInputs.cache
+C:\Users\Acer\Desktop\New folder (2)\Feane\obj\Debug\net8.0\Feane.AssemblyInfo.cs
+C:\Users\Acer\Desktop\New folder (2)\Feane\obj\Debug\net8.0\Feane.csproj.CoreCompileInputs.cache
+C:\Users\Acer\Desktop\New folder (2)\Feane\obj\Debug\net8.0\Feane.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Acer\Desktop\New folder (2)\Feane\obj\Debug\net8.0\Feane.RazorAssemblyInfo.cache
+C:\Users\Acer\Desktop\New folder (2)\Feane\obj\Debug\net8.0\Feane.RazorAssemblyInfo.cs
+C:\Users\Acer\Desktop\New folder (2)\Feane\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Acer\Desktop\New folder (2)\Feane\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Acer\Desktop\New folder (2)\Feane\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Acer\Desktop\New folder (2)\Feane\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Acer\Desktop\New folder (2)\Feane\obj\Debug\net8.0\scopedcss\bundle\Feane.styles.css
+C:\Users\Acer\Desktop\New folder (2)\Feane\obj\Debug\net8.0\scopedcss\projectbundle\Feane.bundle.scp.css
+C:\Users\Acer\Desktop\New folder (2)\Feane\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Acer\Desktop\New folder (2)\Feane\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Acer\Desktop\New folder (2)\Feane\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Acer\Desktop\New folder (2)\Feane\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Acer\Desktop\New folder (2)\Feane\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Acer\Desktop\New folder (2)\Feane\obj\Debug\net8.0\Feane.dll
+C:\Users\Acer\Desktop\New folder (2)\Feane\obj\Debug\net8.0\refint\Feane.dll
+C:\Users\Acer\Desktop\New folder (2)\Feane\obj\Debug\net8.0\Feane.pdb
+C:\Users\Acer\Desktop\New folder (2)\Feane\obj\Debug\net8.0\Feane.genruntimeconfig.cache
+C:\Users\Acer\Desktop\New folder (2)\Feane\obj\Debug\net8.0\ref\Feane.dll
+C:\Users\Acer\Desktop\mvc-practice\Feane\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Acer\Desktop\mvc-practice\Feane\bin\Debug\net8.0\appsettings.json
+C:\Users\Acer\Desktop\mvc-practice\Feane\bin\Debug\net8.0\Feane.staticwebassets.endpoints.json
+C:\Users\Acer\Desktop\mvc-practice\Feane\bin\Debug\net8.0\Feane.staticwebassets.runtime.json
+C:\Users\Acer\Desktop\mvc-practice\Feane\bin\Debug\net8.0\Feane.exe
+C:\Users\Acer\Desktop\mvc-practice\Feane\bin\Debug\net8.0\Feane.deps.json
+C:\Users\Acer\Desktop\mvc-practice\Feane\bin\Debug\net8.0\Feane.runtimeconfig.json
+C:\Users\Acer\Desktop\mvc-practice\Feane\bin\Debug\net8.0\Feane.dll
+C:\Users\Acer\Desktop\mvc-practice\Feane\bin\Debug\net8.0\Feane.pdb
+C:\Users\Acer\Desktop\mvc-practice\Feane\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Acer\Desktop\mvc-practice\Feane\obj\Debug\net8.0\Feane.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Acer\Desktop\mvc-practice\Feane\obj\Debug\net8.0\Feane.AssemblyInfoInputs.cache
+C:\Users\Acer\Desktop\mvc-practice\Feane\obj\Debug\net8.0\Feane.AssemblyInfo.cs
+C:\Users\Acer\Desktop\mvc-practice\Feane\obj\Debug\net8.0\Feane.csproj.CoreCompileInputs.cache
+C:\Users\Acer\Desktop\mvc-practice\Feane\obj\Debug\net8.0\Feane.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Acer\Desktop\mvc-practice\Feane\obj\Debug\net8.0\Feane.RazorAssemblyInfo.cache
+C:\Users\Acer\Desktop\mvc-practice\Feane\obj\Debug\net8.0\Feane.RazorAssemblyInfo.cs
+C:\Users\Acer\Desktop\mvc-practice\Feane\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Acer\Desktop\mvc-practice\Feane\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Acer\Desktop\mvc-practice\Feane\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Acer\Desktop\mvc-practice\Feane\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Acer\Desktop\mvc-practice\Feane\obj\Debug\net8.0\scopedcss\bundle\Feane.styles.css
+C:\Users\Acer\Desktop\mvc-practice\Feane\obj\Debug\net8.0\scopedcss\projectbundle\Feane.bundle.scp.css
+C:\Users\Acer\Desktop\mvc-practice\Feane\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Acer\Desktop\mvc-practice\Feane\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Acer\Desktop\mvc-practice\Feane\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Acer\Desktop\mvc-practice\Feane\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Acer\Desktop\mvc-practice\Feane\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Acer\Desktop\mvc-practice\Feane\obj\Debug\net8.0\Feane.dll
+C:\Users\Acer\Desktop\mvc-practice\Feane\obj\Debug\net8.0\refint\Feane.dll
+C:\Users\Acer\Desktop\mvc-practice\Feane\obj\Debug\net8.0\Feane.pdb
+C:\Users\Acer\Desktop\mvc-practice\Feane\obj\Debug\net8.0\Feane.genruntimeconfig.cache
+C:\Users\Acer\Desktop\mvc-practice\Feane\obj\Debug\net8.0\ref\Feane.dll
